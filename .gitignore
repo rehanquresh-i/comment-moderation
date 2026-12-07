@@ -1,0 +1,8 @@
+.venv/
+data/
+__pycache__/
+.env
+models/
+results/predictions.csv
+results/analysis.txt
+
